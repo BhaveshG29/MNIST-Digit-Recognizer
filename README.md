@@ -210,5 +210,5 @@ This project demonstrates:
 This implementation prioritizes clarity over optimization.  The project serves as a foundational understanding of how neural networks operate at a mathematical level.
 
 ## Contact
--GitHub: [BhaveshG29](https://github.com/BhaveshG29)
--LinkedIn: [Bhavesh Gaikwad](https://www.linkedin.com/in/bhavesh-gaikwad-663a34257/)
+- GitHub: [BhaveshG29](https://github.com/BhaveshG29)
+- LinkedIn: [Bhavesh Gaikwad](https://www.linkedin.com/in/bhavesh-gaikwad-663a34257/)
